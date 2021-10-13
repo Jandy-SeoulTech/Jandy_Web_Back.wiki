@@ -11,5 +11,4 @@
 
 ## 
 
-- validation   
-[Link](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Validation-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%A6%AC)
+- [validation 사용 방법](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Validation-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%A6%AC)
