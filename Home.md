@@ -9,6 +9,7 @@
 ## Docs
 - [Contributing guidelines](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/contributing-guidelines)
 - [Code of Conduct](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Code-of-Conduct)
+- [커밋 메시지 컨벤션](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [브런치 전략 및 컨벤션](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%EB%B8%8C%EB%9F%B0%EC%B9%98-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [아키텍처](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Upgle-Architecture)
 - [프로젝트 구조](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
