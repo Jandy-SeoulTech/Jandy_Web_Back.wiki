@@ -15,6 +15,6 @@
 - [아키텍처](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Upgle-Architecture)
 - [프로젝트 구조](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 - [DB 설계](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/DB-%EC%84%A4%EA%B3%84)
-
+- [환경변수파일](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98%ED%8C%8C%EC%9D%BC-%EC%84%A4%EB%AA%85)
 ## Docs
 - [validation 사용 방법](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Validation-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%A6%AC)
