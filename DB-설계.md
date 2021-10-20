@@ -82,13 +82,78 @@
 |updatedAt|DATETIME(3)||수정 날짜|
 
 ### 7. channels Table (채널)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|채널 고유ID|
+|name|VARCHAR(191)||채널이름|
+|introduce|TEXT||채널 소개|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+|adminId|INT|FORIGNKEY|사용자의 id를 참조하는 외래키|
+|channelImage|TEXT||채널 이미지를 저장한 주소|
+
 ### 8. tags Table (태그 [채널, 아카이브])
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|태그 고유ID|
+|name|VARCHAR(191)||태그 이름|
+|introduce|TEXT||태그 소개|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 9. channel_tags Table (채널 태그)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|channelId|INT|FOREIGN|참조하는 채널 ID|
+|tagId|INT|FOREIGN|참조하는 태그 ID|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 10. categories Table (카테고리)
+
 ### 11. ban Table (밴)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|userId|INT|FOREIGN|참조하는 사용자 ID|
+|channelId|INT|FOREIGN|참조하는 채널 ID|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 12. participant Table (채널 참여자)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|userId|INT|FOREIGN|참조하는 사용자 ID|
+|channelId|INT|FOREIGN|참조하는 채널 ID|
+
 ### 13. channel_like Table (채널 좋아요)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|userId|INT|FOREIGN|참조하는 사용자 ID|
+|channelId|INT|FOREIGN|참조하는 채널 ID|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 14. posts Table (게시글)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|포스트 고유ID|
+|title|VARCHAR(191)||포스ㅡ제목|
+|status|ENUM||[Notice,Open,Reservation,Close,Clear,Archived] 중 가능|
+|content|TEXT||포스트 내용|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+|reservedAt|DATETIME(3)||재능 공유 예약 시간 설정|
+|adminId|INT|FORIGNKEY|사용자의 id를 참조하는 외래키|
+|channelId|INT|FORIGNKEY|채널의 id를 참조하는 외래키|
+|channelImage|TEXT||채널 이미지를 저장한 주소|
+
 ### 15. comments Table (댓글 [게시글,아카이브])
 ### 16. attention Table (게시글 관심 사용자)
 ### 17. channel_rooms Table (채널 룸)
