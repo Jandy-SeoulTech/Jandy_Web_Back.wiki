@@ -8,6 +8,7 @@
 - [브런치 전략 및 컨벤션](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%EB%B8%8C%EB%9F%B0%EC%B9%98-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [이슈 작성법](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/issue-%EC%9E%91%EC%84%B1%EB%B2%95)
 ## 프로젝트
+- [PR 작성법](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/PR-%EC%9E%91%EC%84%B1%EB%B2%95)
 
 - [아키텍처](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Upgle-Architecture)
 - [프로젝트 구조](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
