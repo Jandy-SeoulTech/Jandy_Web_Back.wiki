@@ -6,7 +6,7 @@
 ## 협업
 - [커밋 메시지 컨벤션](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [브런치 전략 및 컨벤션](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%EB%B8%8C%EB%9F%B0%EC%B9%98-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
+- [이슈 작성법](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/issue-%EC%9E%91%EC%84%B1%EB%B2%95)
 ## 프로젝트
 
 - [아키텍처](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Upgle-Architecture)
