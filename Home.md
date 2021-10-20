@@ -9,6 +9,7 @@
 - [이슈 작성법](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/issue-%EC%9E%91%EC%84%B1%EB%B2%95)
 - [PR 작성법](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/PR-%EC%9E%91%EC%84%B1%EB%B2%95)
 - [git hook](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/git-hook)
+- [협업방식 요약](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/%ED%98%91%EC%97%85%EB%B0%A9%EC%8B%9D-%EC%9A%94%EC%95%BD)
 
 ## 프로젝트
 - [아키텍처](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/wiki/Upgle-Architecture)
