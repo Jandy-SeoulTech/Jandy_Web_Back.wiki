@@ -152,15 +152,116 @@
 |reservedAt|DATETIME(3)||재능 공유 예약 시간 설정|
 |adminId|INT|FORIGNKEY|사용자의 id를 참조하는 외래키|
 |channelId|INT|FORIGNKEY|채널의 id를 참조하는 외래키|
-|channelImage|TEXT||채널 이미지를 저장한 주소|
 
 ### 15. comments Table (댓글 [게시글,아카이브])
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|댓글 고유ID|
+|content|TEXT||댓글 내용|
+|authorId|INT|FORIGNKEY|사용자의 id를 참조하는 외래키|
+|postId|INT|FORIGNKEY|게시글의 댓글일 경우, 포스트의 id를 참조하는 외래키|
+|archiveId|INT|FORIGNKEY|아카이브 댓글일 경우, 아카이브의 id를 참조하는 외래키|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 16. attention Table (게시글 관심 사용자)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|userId|INT|FOREIGN|참조하는 사용자 ID|
+|postId|INT|FOREIGN|참조하는 포스트 ID|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
+
 ### 17. channel_rooms Table (채널 룸)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|채널 룸 고유ID|
+|status|ENUM||[Open,Reservation,Close,Archived] 중 가능|
+|name|VARCHAR(191)|NOT NULL|채널룸제목|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+|reservedAt|DATETIME(3)||재능 공유 예약 시간 설정|
+|userId|INT|FORIGNKEY|사용자의 id를 참조하는 외래키|
+|channelId|INT|FORIGNKEY|채널의 id를 참조하는 외래키|
+|postId|INT|FORIGNKEY|포스트의 id를 참조하는 외래키|
+
 ### 18. room_users Table (채팅 참가 사용자)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|userId|INT|FOREIGN|참조하는 사용자 ID|
+|channelId|INT|FOREIGN|참조하는 채널 ID|
+|status|VARCHAR(191)||참여자의 상태|
+
 ### 19. chat_messages Table (채팅 메시지)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|채팅 고유ID|
+|status|VARCHAR(191)||리뷰 상태|
+|content|TEXT||채팅 내용|
+|sendUserId|INT|FORIGNKEY|사용자의 id를 참조하는 외래키|
+|answerdId|INT|FORIGNKEY|답장 채팅의 id를 참조하는 외래키|
+|channelRoomId|INT|FORIGNKEY|채널 룸의 id를 참조하는 외래키|
+|channelId|INT|FORIGNKEY|채널의 id를 참조하는 외래키|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 20. reviews Table (리뷰)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|리뷰 고유ID|
+|content|TEXT||리뷰 내용|
+|reviewedUserId|INT|FORIGNKEY|리뷰받는 사용자의 id를 참조하는 외래키|
+|reviewerId|INT|FORIGNKEY|리뷰하는 사용자의 id를 참조하는 외래키|
+|channelId|INT|FORIGNKEY|채널의 id를 참조하는 외래키|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 21. archives Table (아카이브)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|아카이브 고유ID|
+|title|VARCHAR(191)||아카이브 제목|
+|status|ENUM||[Private,Public] 중 가능|
+|content|TEXT||포스트 내용|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+|ownerId|INT|FORIGNKEY|소유자의 id를 참조하는 외래키|
+|channelId|INT|FORIGNKEY|채널의 id를 참조하는 외래키|
+|postId|INT|FORIGNKEY|포스트의 id를 참조하는 외래키|
+
 ### 22. archive_tags Table (아카이브 태그)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|archivedId|INT|FOREIGN|참조하는 아카이브 ID|
+|tagId|INT|FOREIGN|참조하는 태그 ID|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 23. archive_like Table (아카이브 좋아요)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|userId|INT|FOREIGN|참조하는 사용자 ID|
+|archiveId|INT|FOREIGN|참조하는 아카이브 ID|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
+
 ### 24. images Table (이미지)
+
+|칼럼|타입|옵션|설명|
+|----|----|------|---------|
+|id|INT|PK|이미지 고유ID|
+|src|TEXT||이미지 저장 경로|
+|postId|INT|FORIGNKEY|포스트의 id를 참조하는 외래키|
+|archiveId|INT|FORIGNKEY|아카이브 id를 참조하는 외래키|
+|createdAt|DATETIME(3)||생성 날짜|
+|updatedAt|DATETIME(3)||수정 날짜|
