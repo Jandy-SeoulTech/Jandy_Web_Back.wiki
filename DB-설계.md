@@ -82,21 +82,21 @@
 |updatedAt|DATETIME(3)||수정 날짜|
 
 ### 7. channels Table (채널)
-### 8. tags Table
-### 9. channel_tags Table
-### 10. categories Table
-### 11. channel_categories Table
-### 12. ban Table
-### 13. participant Table
-### 14. channel_like Table
-### 15. posts Table
-### 16. comments Table
-### 17. attention Table
-### 18. channel_rooms Table
-### 19. room_users Table
-### 20. chat_messages Table
-### 21. reviews Table
-### 22. archives Table
-### 23. archive_tags Table
-### 24. archive_like Table
-### 25. images Table
+### 8. tags Table (태그 [채널, 아카이브])
+### 9. channel_tags Table (채널 태그)
+### 10. categories Table (카테고리)
+### 11. channel_categories Table (채널 카테고리)
+### 12. ban Table (밴)
+### 13. participant Table (채널 참여자)
+### 14. channel_like Table (채널 좋아요)
+### 15. posts Table (게시글)
+### 16. comments Table (댓글 [게시글,아카이브])
+### 17. attention Table (게시글 관심 사용자)
+### 18. channel_rooms Table (채널 룸)
+### 19. room_users Table (채팅 참가 사용자)
+### 20. chat_messages Table (채팅 메시지)
+### 21. reviews Table (리뷰)
+### 22. archives Table (아카이브)
+### 23. archive_tags Table (아카이브 태그)
+### 24. archive_like Table (아카이브 좋아요)
+### 25. images Table (이미지)
