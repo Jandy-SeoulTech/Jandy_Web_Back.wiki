@@ -1,5 +1,6 @@
 ## ERD 설계
-
+- ERD 이미지
+![JandyWeb](https://user-images.githubusercontent.com/38745815/139816475-1aa5928e-9727-4aa7-b431-1b5288a83a62.png)
 - [ERD 문서 다운로드](https://github.com/Jandy-SeoulTech/Jandy_Web_Back/files/7374776/erd.pdf)
 
 ## ORM
